@@ -1,6 +1,6 @@
 # LS:MP Lua
 
-VS Code extension for the LS:MP GTA V platform, for Lua 5.5 (luax).
+VS Code extension for LS:MP, with Luax IntelliSense for Lua 5.5.
 
 ## Settings
 
@@ -12,3 +12,11 @@ VS Code extension for the LS:MP GTA V platform, for Lua 5.5 (luax).
 | `lsmp.updateIntervalHours` | number | `1` | Hours between checks. `0`: only when a workspace opens. |
 | `lsmp.serverPath` | string | `""` | Path to `lsmp-server.exe`. Empty: auto-detect. |
 | `lsmp.eventTypes` | boolean | `true` | Infer event handler parameters and call results. |
+
+## Credits
+
+Inspired by [cfxlua-vscode](https://github.com/overextended/cfxlua-vscode) by [Overextended](https://github.com/overextended), the Lua extension for FiveM and RedM. Thanks to them for showing how to build a game platform's Lua tooling on top of the Lua language server.
+
+## License
+
+[MIT](LICENSE)

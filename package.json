@@ -4,6 +4,7 @@
   "description": "Unofficial IntelliSense for LS:MP",
   "version": "0.1.1",
   "publisher": "spacev",
+  "license": "MIT",
   "icon": "images/icon.png",
   "repository": {
     "type": "git",
